@@ -17,6 +17,18 @@ git add "nome do Arquivo"
 git commit -m 'primeiro commit'
 ~~~
 
+### 4. Configurar credenciais do Git
+~~~ bash
+git config user.name 'nome-do-usuario' 
+git config user.email 'email-do-usuario'
+~~~
+
+### 5. 
+
+~~~ bash
+
+~~~
+
 - renan
 
 ~~~ html
