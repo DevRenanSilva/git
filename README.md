@@ -23,15 +23,9 @@ git config user.name 'nome-do-usuario'
 git config user.email 'email-do-usuario'
 ~~~
 
-### 5. 
+### 5. Mudar o nome da branch
 
 ~~~ bash
-
-~~~
-
-- renan
-
-~~~ html
-<H1> Hello Word<H1>
+git branch -M 'nome-da-branch'
 ~~~
 
